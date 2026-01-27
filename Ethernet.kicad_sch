@@ -2448,6 +2448,17 @@
 		)
 		(uuid "9cb7172e-f857-4df9-b617-b4cc1dd8f091")
 	)
+	(text "KEEP NOTHING NEEDS CHANGING"
+		(exclude_from_sim no)
+		(at 99.568 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "d6a295f6-ea28-4981-88bf-a8483d999c82")
+	)
 	(junction
 		(at 77.47 53.34)
 		(diameter 0)

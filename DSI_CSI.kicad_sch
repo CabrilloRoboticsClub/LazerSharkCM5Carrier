@@ -1243,6 +1243,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "REMOVE THIS BLOCK, USED FOR CAMERAS. WE DO NOT HAVE A USE"
+		(exclude_from_sim no)
+		(at 158.242 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "aa091140-382f-49d5-b616-68c728bf508a")
+	)
 	(text "[DSI_CSI]"
 		(exclude_from_sim no)
 		(at 30.226 19.304 0)

@@ -1458,6 +1458,17 @@
 		)
 		(uuid "2fb9bbef-d7e5-4202-987c-d59b76437286")
 	)
+	(text "STUPID BUCK FUCK TRASH PILE, WE DO NOT NEED HDMI THIS PAGE CAN BE REMOVED COMPLEATLY"
+		(exclude_from_sim no)
+		(at 106.426 16.764 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "30547114-fc03-4b23-8069-d0e30109ec94")
+	)
 	(junction
 		(at 31.75 118.11)
 		(diameter 0)

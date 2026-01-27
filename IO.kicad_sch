@@ -2773,6 +2773,60 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "KEEP!!!\n(PROABLY WILL NOT POPULATE)"
+		(exclude_from_sim no)
+		(at 172.72 60.706 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "1ef0d5cb-d63d-4d6d-ac95-9cb8e50c8ea8")
+	)
+	(text "KEEP!!!\n"
+		(exclude_from_sim no)
+		(at 186.182 15.494 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "41cef33d-3a02-43ff-879c-918f2e972d28")
+	)
+	(text "THINK WE SHOULD REPLACE WITH THE BME280, AS WE HAVE WORKED WITH THAT A BUNCH\nIN THE PAST AN KNOW IT DOES WHAT WE WANT.\n\nCOPPY REFFRANCE DESINGS OVER"
+		(exclude_from_sim no)
+		(at 81.026 135.636 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6e783631-7632-4c2b-84e3-24541add89b9")
+	)
+	(text "TODO: IT WOULD PROABLY BE GOOD TO BREAK OUT A FEW GPIOs POSSABLY WITH LEDS ON THEM FOR DEBUGING?"
+		(exclude_from_sim no)
+		(at 67.818 2.032 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "8324f94a-8f5f-4206-8583-f754925e2894")
+	)
+	(text "KEEP!!!\n"
+		(exclude_from_sim no)
+		(at 85.09 42.672 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "836c1054-3a96-450f-a39b-9372a071ee71")
+	)
 	(text "[IOs]"
 		(exclude_from_sim no)
 		(at 24.638 22.098 0)
@@ -2795,6 +2849,72 @@
 			(justify left bottom)
 		)
 		(uuid "bf184373-ed61-492f-b3f3-542ba38801cf")
+	)
+	(text "KEEP!!!\n"
+		(exclude_from_sim no)
+		(at 32.258 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "bfdc7b9a-d9c8-40ff-abbe-9e14a0975f30")
+	)
+	(text "TODO: ADD ANOTHER HIERICAL PAGE FOR CAN HARDARE UNDER THIS PAGE"
+		(exclude_from_sim no)
+		(at 69.088 153.924 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "c387a16b-8864-47c9-85b5-950545195e6b")
+	)
+	(text "KEEP!!!\n"
+		(exclude_from_sim no)
+		(at 64.262 81.788 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "c588544b-bbe3-49a2-802c-7dc1b5426603")
+	)
+	(text "KEEP!!!\n"
+		(exclude_from_sim no)
+		(at 130.81 25.908 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "e1e7ebd0-420a-4696-a3d0-c795a729d031")
+	)
+	(text "KEEP BUT REFACTOR, WE WANT JUST TEST POINTS FOR\nTHIS SUFF, AND THE SPI THE CAN CONTROOLER IS CONNTED TO"
+		(exclude_from_sim no)
+		(at 103.632 66.802 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "ed4d512f-9c7a-4310-912f-761d4e3c6ff2")
+	)
+	(text "KEEP!!!\n"
+		(exclude_from_sim no)
+		(at 42.926 58.166 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "f6816ade-29c8-412b-aad2-7fb42e41a52e")
 	)
 	(junction
 		(at 50.8 85.09)

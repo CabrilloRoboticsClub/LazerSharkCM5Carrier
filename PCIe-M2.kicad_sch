@@ -3098,6 +3098,17 @@
 		)
 		(uuid "806afd3c-3b9f-4694-9126-cae1e5502866")
 	)
+	(text "REMOVE THIS BLOCK, USED FOR CAMERAS. WE DO NOT HAVE A USE"
+		(exclude_from_sim no)
+		(at 65.786 94.996 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "cbeaca89-ffd5-4eb1-bee5-ad9d43154b6d")
+	)
 	(junction
 		(at 146.05 27.94)
 		(diameter 0)

@@ -4099,6 +4099,17 @@
 			"C_P"
 		)
 	)
+	(text "NEED TO VERRY CACFULY GO THROUGH AND UPDATE PINOUTS BASED ON WHAT WAS ADDED/ RMOVED"
+		(exclude_from_sim no)
+		(at 157.988 33.02 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "1047c9c8-9b05-43ab-b974-592f91f66298")
+	)
 	(text "CM mechanicals"
 		(exclude_from_sim no)
 		(at 320.802 250.19 0)

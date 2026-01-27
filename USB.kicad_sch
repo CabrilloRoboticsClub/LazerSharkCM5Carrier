@@ -1475,6 +1475,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TODO: WE NEED TO ADD A USB HUB IC AND MORE USB PORTS. I WILL FIND A CONNTOR WELL SUTED FOR THE USB. WE NEED TO FIND A GODO HUB IC THAT WILL WORK"
+		(exclude_from_sim no)
+		(at 49.276 58.928 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "11ddb6a7-4270-438c-b58b-38b86812d68a")
+	)
 	(text "[USB2.0]"
 		(exclude_from_sim no)
 		(at 30.988 21.336 0)

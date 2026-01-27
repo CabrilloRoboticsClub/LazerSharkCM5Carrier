@@ -3072,6 +3072,17 @@
 		)
 		(uuid "52d09a20-15f1-4d0b-a430-46f6381de648")
 	)
+	(text "TODO: UPDATE POWER INPUT CONNETION AND PROTECTION- I WILL TAKE CARE OF IT"
+		(exclude_from_sim no)
+		(at -4.572 38.354 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "6a0ebddc-f019-4c3b-bc0b-c45a27f1f33b")
+	)
 	(text "TypeC Power connector"
 		(exclude_from_sim no)
 		(at 24.638 43.688 0)
@@ -3082,6 +3093,17 @@
 			(justify left bottom)
 		)
 		(uuid "999b188b-39f8-465a-a50f-bbe95601fa0f")
+	)
+	(text "NEED TO UPDAT TOP LEVEL! REMOVE/ ADD NEW HIERICAL BLOCKS"
+		(exclude_from_sim no)
+		(at 246.126 96.52 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(color 255 64 237 1)
+			)
+		)
+		(uuid "a16a6efe-86bc-4ec9-a056-aa89e4191088")
 	)
 	(text "Discharge Resistor\nNeeded by some\nType C PSUs"
 		(exclude_from_sim no)
